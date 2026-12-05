@@ -75,6 +75,7 @@ volumes: [/var/lib/postgresql/data]
 ---
 
 ### Find the volume on srv1(your host)
+
 Since your Compose project is named advanced-rag, the default volume name is advanced-rag_embedding_models. To print its host path, run:
 ```bash
 docker volume inspect advanced-rag_embedding_models --format '{{.Mountpoint}}'
