@@ -86,6 +86,8 @@ docker inspect "$(docker compose ps -q embedding)" \
   --format '{{range .Mounts}}{{println .Type .Source "->" .Destination}}{{end}}'
 ```
 
+---
+
 ### set the output format of the build progress to "plain text mode"
 
 ```bash
