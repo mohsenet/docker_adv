@@ -30,8 +30,8 @@ docker run hello-world
 
 ### Multi mirror
 
-
 Configure alternative mirrors
+
 ```python
 sudo tee /etc/docker/daemon.json <<'EOF'
 {
