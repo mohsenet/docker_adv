@@ -47,7 +47,7 @@ EOF
 
 Validate configuration
 ```bash
-sudo dockerd --validate --config-file=/etc/docker/daemon.json
+sudo docker --validate --config-file=/etc/docker/daemon.json
 ```
 
 Restart Docker
