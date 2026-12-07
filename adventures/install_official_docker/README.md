@@ -4,6 +4,10 @@
 ```bash
 sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-compose-v2 docker-doc docker-buildx podman-docker containerd runc | cut -f1)
 ```
+Uninstalled Docker that installed with snap
+```bash
+sudo snap remove --purge docker
+```
 
 ### Install the necessary prerequisites and add Docker's official GPG key:
 ```bash
