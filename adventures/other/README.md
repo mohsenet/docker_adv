@@ -93,3 +93,10 @@ docker inspect "$(docker compose ps -q embedding)" \
 ```bash
 docker compose --progress plain build qdrant
 ```
+
+---
+
+Uninstalled Docker that installed with snap
+```bash
+sudo snap remove --purge docker
+```
