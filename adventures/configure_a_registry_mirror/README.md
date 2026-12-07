@@ -32,6 +32,13 @@ docker run hello-world
 
 Configure alternative mirrors
 
+```bash
+sudo mkdir -p /etc/docker
+```
+```bash
+sudo touch /etc/docker/daemon.json
+```
+
 ```python
 sudo tee /etc/docker/daemon.json <<'EOF'
 {
