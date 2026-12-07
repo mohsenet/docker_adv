@@ -43,10 +43,16 @@ sudo touch /etc/docker/daemon.json
 sudo tee /etc/docker/daemon.json <<'EOF'
 {
   "registry-mirrors": [
-    "https://docker.arvancloud.ir",
-    "https://mirror2.chabokan.net",
-    "https://docker.iranserver.com",
+    "https://docker.arvancloud.ir"
+    "https://mirror2.chabokan.net"
+    "https://docker.iranserver.com"
     "https://registry.docker.ir"
+    "https://docker-mirror.liara.ir"
+    "https://mirror-docker.runflare.com"
+    "https://hub.megan.ir"
+    "https://docker.kernel.ir"
+    "https://docker.hyperclouds.ir"
+    "https://mirrors.pardisco.co"
   ]
 }
 EOF
